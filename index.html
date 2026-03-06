@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Anwesha ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+text-align:center;
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+overflow:hidden;
+}
+
+.container{
+margin-top:120px;
+}
+
+h1{
+font-size:65px;
+animation: glow 2s infinite alternate;
+}
+
+p{
+font-size:24px;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4d6d;
+cursor:pointer;
+margin:10px;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 10px white;}
+to{ text-shadow:0 0 40px yellow;}
+}
+
+/* Floating hearts */
+.heart{
+position:absolute;
+color:white;
+font-size:30px;
+animation: float 8s linear infinite;
+}
+
+.heart:nth-child(1){left:10%; animation-duration:6s;}
+.heart:nth-child(2){left:30%; animation-duration:8s;}
+.heart:nth-child(3){left:50%; animation-duration:7s;}
+.heart:nth-child(4){left:70%; animation-duration:9s;}
+.heart:nth-child(5){left:90%; animation-duration:10s;}
+
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="heart">❤️</div>
+<div class="heart">💖</div>
+<div class="heart">💕</div>
+<div class="heart">💗</div>
+<div class="heart">💓</div>
+
+<div class="container">
+
+<h1>🎉 Happy Birthday Anwesha 🎂</h1>
+
+<p>You are an amazing person and today is your special day! ✨</p>
+
+<button onclick="showMessage()">🎁 Click for a Special Message</button>
+<button onclick="playMusic()">🎵 Birthday Music</button>
+
+<p id="msg"></p>
+
+</div>
+
+<audio id="music">
+<source src="https://www2.cs.uic.edu/~i101/SoundFiles/BirthdaySong.mp3" type="audio/mp3">
+</audio>
+
+<script>
+function showMessage(){
+document.getElementById("msg").innerHTML =
+"Dear Anwesha 💖<br>May your birthday be filled with happiness, laughter, and beautiful memories. You deserve all the joy in the world! ✨";
+}
+
+function playMusic(){
+document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
